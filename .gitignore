@@ -1,0 +1,57 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Local datasets and extracted data
+data/
+dataset/
+datasets/
+Train/
+Test/
+
+# Training outputs and experiment artifacts
+checkpoints/
+experiments/
+logs/
+runs/
+tensorboard/
+
+# Intermediate model weights and checkpoints
+*.h5
+*.weights.h5
+*_checkpoint.keras
+
+# Note:
+# Do not ignore traffic_sign_cnn.keras.
+# It is the inference model required by app.py.
