@@ -10,7 +10,7 @@ The current implementation is an interactive prototype that processes an image e
 ## Live Application
 The interactive traffic sign classification model is deployed on Streamlit Community Cloud and can be accessed directly via the link below:
 
-* **Web Application:** [SignSight Traffic Sign Classifier](https://streamlit.app)
+* **Web Application:** [SignSight Traffic Sign Classifier](https://signsight-7jsatq7drf9jldeubtuqky.streamlit.app/)
 
 
 ## Project objectives
